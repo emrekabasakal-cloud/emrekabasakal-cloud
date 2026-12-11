@@ -1,125 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" height="100%" role="img" aria-label="emrekabasakal-cloud Noir Detective Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" height="100%" role="img" aria-label="emrekabasakal-cloud Detective Case File">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b0f17" />
-      <stop offset="55%" stop-color="#131926" />
-      <stop offset="100%" stop-color="#1f121d" />
+    <linearGradient id="bgNoir" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090a0f" />
+      <stop offset="55%" stop-color="#141620" />
+      <stop offset="100%" stop-color="#1d1118" />
     </linearGradient>
 
-    <radialGradient id="crimsonGlow" cx="78%" cy="28%" r="42%">
-      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.28" />
-      <stop offset="60%" stop-color="#881337" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0" />
+    <radialGradient id="lampLight" cx="25%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.12" />
+      <stop offset="60%" stop-color="#b45309" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#090a0f" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="cyanGlow" cx="20%" cy="80%" r="45%">
-      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0" />
+    <radialGradient id="redAlert" cx="84%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#090a0f" stop-opacity="0" />
     </radialGradient>
 
-    <clipPath id="cardClip">
+    <clipPath id="clipHeader">
       <rect x="0" y="0" width="900" height="260" rx="16" ry="16" />
+    </clipPath>
+
+    <clipPath id="scanBox">
+      <rect x="705" y="34" width="140" height="126" rx="12" ry="12" />
     </clipPath>
 
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-      .title { font-size: 38px; font-weight: 800; fill: #f8fafc; letter-spacing: -0.5px; }
-      .subtitle { font-size: 14px; fill: #94a3b8; }
-      .quote { font-size: 14px; fill: #fda4af; font-weight: 600; }
-      .badge-title { font-size: 13px; fill: #f1f5f9; font-weight: 600; }
-      .badge-sub { font-size: 11px; fill: #94a3b8; }
-      .case-tag { font-size: 11px; fill: #f43f5e; font-weight: 700; letter-spacing: 1.5px; }
+      .title { font-size: 36px; font-weight: 800; fill: #f8fafc; letter-spacing: -0.5px; }
+      .sub { font-size: 13.5px; fill: #cbd5e1; }
+      .quote { font-size: 13.5px; fill: #fda4af; font-weight: 600; }
+      .tag { font-size: 11px; fill: #f59e0b; font-weight: 700; letter-spacing: 2px; }
+      .stamp { font-size: 12px; font-weight: 800; fill: #f43f5e; letter-spacing: 2px; }
+      .loc-title { font-size: 12.5px; fill: #f1f5f9; font-weight: 700; }
+      .loc-sub { font-size: 10.5px; fill: #94a3b8; }
+      .footer-txt { font-size: 11.5px; fill: #94a3b8; }
       @keyframes blink {
         0%, 49% { opacity: 1; }
         50%, 100% { opacity: 0; }
       }
-      @keyframes pulseRing {
-        0% { transform: scale(0.8); opacity: 0.7; }
-        70% { transform: scale(1.7); opacity: 0; }
-        100% { transform: scale(1.7); opacity: 0; }
-      }
-      @keyframes drift {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-4px); }
-      }
-      .cursor { animation: blink 1.05s infinite; }
-      .radar-ring { transform-origin: 730px 105px; animation: pulseRing 3.4s infinite ease-out; }
-      .cloud-float { animation: drift 5s infinite ease-in-out; }
+      .cursor { animation: blink 1s infinite; }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
+  <g clip-path="url(#clipHeader)">
     <!-- Background -->
-    <rect x="0" y="0" width="900" height="260" fill="url(#bgGrad)" />
-    <rect x="0" y="0" width="900" height="260" fill="url(#crimsonGlow)" />
-    <rect x="0" y="0" width="900" height="260" fill="url(#cyanGlow)" />
+    <rect x="0" y="0" width="900" height="260" fill="url(#bgNoir)" />
+    <rect x="0" y="0" width="900" height="260" fill="url(#lampLight)" />
+    <rect x="0" y="0" width="900" height="260" fill="url(#redAlert)" />
 
-    <!-- Subtle detective grid -->
-    <g stroke="#1e293b" stroke-width="1" opacity="0.45">
-      <line x1="0" y1="65" x2="900" y2="65" />
-      <line x1="0" y1="130" x2="900" y2="130" />
-      <line x1="0" y1="195" x2="900" y2="195" />
-      <line x1="180" y1="0" x2="180" y2="260" />
-      <line x1="360" y1="0" x2="360" y2="260" />
-      <line x1="540" y1="0" x2="540" y2="260" />
-      <line x1="720" y1="0" x2="720" y2="260" />
-    </g>
+    <!-- Caution / Crime-scene subtle top stripe -->
+    <rect x="0" y="0" width="900" height="5" fill="#e11d48" opacity="0.85" />
 
-    <!-- Animated Rain Streaks (Noir atmosphere) -->
-    <g stroke="#94a3b8" stroke-width="1" opacity="0.18">
-      <line x1="120" y1="-20" x2="105" y2="25">
-        <animateTransform attributeName="transform" type="translate" from="0 -20" to="-40 300" dur="2.2s" repeatCount="indefinite" />
+    <!-- Noir Rain -->
+    <g stroke="#94a3b8" stroke-width="1" opacity="0.16">
+      <line x1="140" y1="-20" x2="125" y2="25">
+        <animateTransform attributeName="transform" type="translate" from="0 -20" to="-40 300" dur="2.1s" repeatCount="indefinite" />
       </line>
-      <line x1="310" y1="-40" x2="295" y2="10">
-        <animateTransform attributeName="transform" type="translate" from="0 -40" to="-40 300" dur="1.9s" repeatCount="indefinite" />
+      <line x1="340" y1="-40" x2="325" y2="10">
+        <animateTransform attributeName="transform" type="translate" from="0 -40" to="-40 300" dur="1.8s" repeatCount="indefinite" />
       </line>
-      <line x1="520" y1="-30" x2="505" y2="20">
-        <animateTransform attributeName="transform" type="translate" from="0 -30" to="-40 300" dur="2.5s" repeatCount="indefinite" />
+      <line x1="540" y1="-30" x2="525" y2="20">
+        <animateTransform attributeName="transform" type="translate" from="0 -30" to="-40 300" dur="2.4s" repeatCount="indefinite" />
       </line>
-      <line x1="680" y1="-50" x2="665" y2="0">
-        <animateTransform attributeName="transform" type="translate" from="0 -50" to="-40 300" dur="2.1s" repeatCount="indefinite" />
-      </line>
-      <line x1="830" y1="-25" x2="815" y2="25">
-        <animateTransform attributeName="transform" type="translate" from="0 -25" to="-40 300" dur="1.7s" repeatCount="indefinite" />
+      <line x1="660" y1="-50" x2="645" y2="0">
+        <animateTransform attributeName="transform" type="translate" from="0 -50" to="-40 300" dur="2.0s" repeatCount="indefinite" />
       </line>
     </g>
 
-    <!-- Radar / Cloud Signal on the right -->
-    <g opacity="0.85">
-      <circle cx="730" cy="105" r="56" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" />
-      <circle cx="730" cy="105" r="34" fill="none" stroke="#475569" stroke-width="1" />
-      <circle cx="730" cy="105" r="34" fill="none" stroke="#f43f5e" stroke-width="1.5" class="radar-ring" />
-      <circle cx="730" cy="105" r="5" fill="#f43f5e" />
-      <!-- Floating cloud silhouette -->
-      <g class="cloud-float" transform="translate(704, 62)">
-        <path d="M14 26h26a10 10 0 0 0 1-19.9A13 13 0 0 0 16.5 4.5 9.5 9.5 0 0 0 14 26Z" fill="#1e293b" stroke="#38bdf8" stroke-width="1.4" opacity="0.9" />
+    <!-- Case File Header & Classified Stamp -->
+    <text x="48" y="48" class="mono tag">EVIDENCE DOSSIER // FILE #001</text>
+    <g transform="translate(460, 26) rotate(-4)">
+      <rect x="0" y="0" width="146" height="26" rx="4" fill="none" stroke="#f43f5e" stroke-width="1.6" opacity="0.8" />
+      <text x="12" y="17" class="mono stamp">ACTIVE CASE</text>
+    </g>
+
+    <!-- Main Identity -->
+    <text x="48" y="100" class="sans title">emrekabasakal-cloud</text>
+    <text x="48" y="128" class="sans sub">Cloud Computing Investigator  •  CachyOS (Linux) 🐧  •  OpenStack</text>
+
+    <!-- Magnifying Glass + Noir Quote -->
+    <g transform="translate(48, 158)">
+      <circle cx="9" cy="9" r="7" fill="none" stroke="#f59e0b" stroke-width="2" />
+      <line x1="14" y1="14" x2="20" y2="20" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round" />
+      <text x="30" y="14" class="mono quote">No system breaks without leaving a clue in the logs.</text>
+      <rect x="478" y="1" width="9" height="16" fill="#f43f5e" class="cursor" />
+    </g>
+
+    <!-- Animated Fingerprint Evidence Scanner (Right) -->
+    <g>
+      <rect x="705" y="34" width="140" height="126" rx="12" fill="#0b0d13" stroke="#334155" stroke-width="1.2" />
+      <text x="721" y="52" class="mono" font-size="9.5" fill="#64748b" letter-spacing="1.2">FORENSIC SCAN</text>
+
+      <!-- Fingerprint arcs -->
+      <g fill="none" stroke="#475569" stroke-width="1.6" stroke-linecap="round">
+        <path d="M 775 72 c -18 0 -30 14 -30 34 c 0 14 4 24 10 32" />
+        <path d="M 775 72 c 18 0 30 14 30 34 c 0 12 -3 21 -8 28" />
+        <path d="M 775 80 c -13 0 -22 11 -22 26 c 0 13 4 22 9 28" />
+        <path d="M 775 80 c 13 0 22 11 22 26 c 0 10 -2 17 -6 23" />
+        <path d="M 775 88 c -8 0 -14 8 -14 18 c 0 11 3 19 8 25" />
+        <path d="M 775 88 c 8 0 14 8 14 18 c 0 8 -2 14 -5 19" />
+        <path d="M 775 96 c -3 0 -6 4 -6 10 c 0 9 2 15 6 20" />
+        <path d="M 775 96 c 3 0 6 4 6 10 c 0 6 -1 11 -3 15" />
+      </g>
+
+      <!-- Red Laser Scan Line -->
+      <g clip-path="url(#scanBox)">
+        <line x1="712" y1="62" x2="838" y2="62" stroke="#f43f5e" stroke-width="2" opacity="0.9">
+          <animate attributeName="y1" values="62;148;62" dur="3.2s" repeatCount="indefinite" />
+          <animate attributeName="y2" values="62;148;62" dur="3.2s" repeatCount="indefinite" />
+        </line>
       </g>
     </g>
 
-    <!-- Case Header Tag -->
-    <text x="48" y="54" class="mono case-tag">CASE FILE // 001 — ACTIVE INVESTIGATION</text>
-
-    <!-- Main Username & Title -->
-    <text x="48" y="106" class="sans title">emrekabasakal-cloud</text>
-    <text x="48" y="134" class="sans subtitle">cloud systems, linux internals &amp; openstack labs — learning by breaking</text>
-
-    <!-- Noir Detective Quote + Blinking Cursor -->
-    <text x="48" y="182" class="mono quote">&gt; Every crash leaves a witness in the logs.</text>
-    <rect x="404" y="168" width="9" height="17" fill="#f43f5e" class="cursor" />
-
-    <!-- Bottom Strip -->
-    <rect x="0" y="218" width="900" height="42" fill="#090d14" opacity="0.82" />
-    <text x="48" y="244" class="mono badge-sub">OS: CachyOS (Arch Linux) 🐧   •   Cloud: OpenStack   •   Focus: Infrastructure &amp; Containers</text>
-
-    <!-- Location Pill -->
-    <g transform="translate(650, 152)">
-      <rect x="0" y="0" width="212" height="48" rx="24" fill="#0f172a" fill-opacity="0.9" stroke="#334155" stroke-width="1" />
-      <circle cx="24" cy="24" r="5" fill="#22c55e">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+    <!-- Location Badge -->
+    <g transform="translate(656, 172)">
+      <rect x="0" y="0" width="206" height="40" rx="20" fill="#0f172a" stroke="#334155" stroke-width="1" />
+      <circle cx="20" cy="20" r="4.5" fill="#f43f5e">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite" />
       </circle>
-      <text x="38" y="22" class="sans badge-title">Ankara / Eskişehir, TR</text>
-      <text x="38" y="37" class="mono badge-sub">GMT+3 · cachyos linux</text>
+      <text x="33" y="18" class="sans loc-title">Ankara / Eskişehir, TR</text>
+      <text x="33" y="31" class="mono loc-sub">GMT+3 · CachyOS Linux 🐧</text>
     </g>
+
+    <!-- Bottom Evidence Strip -->
+    <rect x="0" y="220" width="900" height="40" fill="#07080c" opacity="0.88" />
+    <text x="48" y="244" class="mono footer-txt">LEAD: Emre Kabasakal   |   TOOLS: OpenStack • Docker • Bash • Systemd   |   STATUS: On the trail 🔍</text>
   </g>
 </svg>

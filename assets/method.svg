@@ -1,155 +1,163 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%" height="100%" role="img" aria-label="Investigation Method Network">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="100%" height="100%" role="img" aria-label="Detective Evidence Board">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d111a" />
-      <stop offset="100%" stop-color="#19131c" />
+    <linearGradient id="boardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c12" />
+      <stop offset="100%" stop-color="#171219" />
     </linearGradient>
 
-    <radialGradient id="nodeGlowRose" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.95" />
-      <stop offset="45%" stop-color="#e11d48" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+    <radialGradient id="amberSpot" cx="68%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0b0c12" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="nodeGlowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95" />
-      <stop offset="45%" stop-color="#0284c7" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
-    </radialGradient>
-
-    <clipPath id="clipBox">
-      <rect x="0" y="0" width="900" height="320" rx="16" ry="16" />
+    <clipPath id="boardClip">
+      <rect x="0" y="0" width="900" height="330" rx="16" ry="16" />
     </clipPath>
 
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-      .hdr { font-size: 13px; font-weight: 700; fill: #f43f5e; letter-spacing: 2px; }
-      .sub { font-size: 12px; fill: #94a3b8; }
-      .step-num { font-size: 10px; fill: #64748b; }
-      .step-title { font-size: 13px; font-weight: 700; fill: #f1f5f9; letter-spacing: 0.6px; }
-      .step-title-hi { font-size: 13px; font-weight: 700; fill: #38bdf8; letter-spacing: 0.6px; }
-      .step-desc { font-size: 11px; fill: #94a3b8; }
-      .node-label { font-size: 11px; fill: #cbd5e1; font-weight: 600; }
+      .hdr { font-size: 13px; font-weight: 800; fill: #f43f5e; letter-spacing: 2px; }
+      .sub { font-size: 11.5px; fill: #94a3b8; }
+      .step-num { font-size: 10px; fill: #f59e0b; font-weight: 700; }
+      .step-title { font-size: 12.5px; font-weight: 700; fill: #f1f5f9; letter-spacing: 0.5px; }
+      .step-desc { font-size: 10.5px; fill: #94a3b8; }
+      .card-id { font-size: 9.5px; fill: #f59e0b; font-weight: 700; }
+      .card-lbl { font-size: 11px; fill: #f8fafc; font-weight: 700; }
+      .card-sub { font-size: 9.5px; fill: #94a3b8; }
     </style>
   </defs>
 
-  <g clip-path="url(#clipBox)">
-    <rect x="0" y="0" width="900" height="320" fill="url(#cardBg)" />
-    <rect x="0.5" y="0.5" width="899" height="319" rx="16" ry="16" fill="none" stroke="#1e293b" stroke-width="1" />
+  <g clip-path="url(#boardClip)">
+    <rect x="0" y="0" width="900" height="330" fill="url(#boardBg)" />
+    <rect x="0" y="0" width="900" height="330" fill="url(#amberSpot)" />
+    <rect x="0.5" y="0.5" width="899" height="329" rx="16" ry="16" fill="none" stroke="#27272a" stroke-width="1" />
 
     <!-- Header -->
-    <text x="42" y="38" class="mono hdr">THE INVESTIGATION METHOD</text>
-    <text x="42" y="56" class="mono sub">a loop, not a guess — observe the system, trace the logs, prove the cause</text>
+    <text x="40" y="36" class="mono hdr">EVIDENCE BOARD // INVESTIGATION WORKFLOW</text>
+    <text x="40" y="54" class="mono sub">every failure is a crime scene — follow the red thread until the root cause confesses</text>
 
-    <!-- Left Step List -->
-    <line x1="56" y1="86" x2="56" y2="278" stroke="#334155" stroke-width="1.5" />
+    <!-- Left Case Checklist -->
+    <line x1="54" y1="84" x2="54" y2="292" stroke="#3f3f46" stroke-width="1.5" />
 
-    <!-- Feedback dotted arc -->
-    <path d="M 46 232 Q 26 205 46 178" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3">
-      <animate attributeName="stroke-dashoffset" from="12" to="0" dur="1.5s" repeatCount="indefinite" />
-    </path>
-
-    <!-- Steps 01..06 -->
     <g>
-      <circle cx="56" cy="88" r="4" fill="#f43f5e" />
-      <text x="72" y="84" class="mono step-num">01</text>
-      <text x="72" y="99" class="sans step-title">SYMPTOM</text>
-      <text x="72" y="113" class="mono step-desc">what broke in CachyOS or OpenStack</text>
+      <circle cx="54" cy="86" r="4.5" fill="#f43f5e" />
+      <text x="70" y="83" class="mono step-num">CLUE 01</text>
+      <text x="70" y="97" class="sans step-title">CRIME SCENE</text>
+      <text x="70" y="110" class="mono step-desc">capture exact error on CachyOS or OpenStack</text>
     </g>
 
     <g>
-      <circle cx="56" cy="128" r="4" fill="#f43f5e" />
-      <text x="72" y="124" class="mono step-num">02</text>
-      <text x="72" y="139" class="sans step-title">TRACE LOGS</text>
-      <text x="72" y="153" class="mono step-desc">journalctl, dmesg, nova &amp; neutron logs</text>
+      <circle cx="54" cy="128" r="4.5" fill="#f43f5e" />
+      <text x="70" y="125" class="mono step-num">CLUE 02</text>
+      <text x="70" y="139" class="sans step-title">LOG FORENSICS</text>
+      <text x="70" y="152" class="mono step-desc">interrogate journalctl, dmesg &amp; cloud logs</text>
     </g>
 
     <g>
-      <circle cx="56" cy="168" r="4" fill="#f43f5e" />
-      <text x="72" y="164" class="mono step-num">03</text>
-      <text x="72" y="179" class="sans step-title">ISOLATE</text>
-      <text x="72" y="193" class="mono step-desc">rule out what it isn't, layer by layer</text>
+      <circle cx="54" cy="170" r="4.5" fill="#f43f5e" />
+      <text x="70" y="167" class="mono step-num">CLUE 03</text>
+      <text x="70" y="181" class="sans step-title">ELIMINATE SUSPECTS</text>
+      <text x="70" y="194" class="mono step-desc">rule out network, DNS, permissions or config</text>
     </g>
 
     <g>
-      <circle cx="56" cy="208" r="5" fill="#38bdf8" />
-      <text x="72" y="204" class="mono step-num">04</text>
-      <text x="72" y="219" class="sans step-title-hi">LAB TEST</text>
-      <text x="72" y="233" class="mono step-desc">reproduce in VM or container safely</text>
+      <circle cx="54" cy="212" r="5" fill="#f59e0b" />
+      <text x="70" y="209" class="mono step-num">CLUE 04</text>
+      <text x="70" y="223" class="sans step-title" fill="#fcd34d">RECONSTRUCT IN LAB</text>
+      <text x="70" y="236" class="mono step-desc">reproduce safely inside VM or container</text>
     </g>
 
     <g>
-      <circle cx="56" cy="248" r="4" fill="#f43f5e" />
-      <text x="72" y="244" class="mono step-num">05</text>
-      <text x="72" y="259" class="sans step-title">FIX &amp; VERIFY</text>
-      <text x="72" y="273" class="mono step-desc">patch root cause, never just reboot</text>
+      <circle cx="54" cy="254" r="4.5" fill="#f43f5e" />
+      <text x="70" y="251" class="mono step-num">CLUE 05</text>
+      <text x="70" y="265" class="sans step-title">PROVE ROOT CAUSE</text>
+      <text x="70" y="278" class="mono step-desc">fix the mechanism, not just the symptom</text>
     </g>
 
     <g>
-      <circle cx="56" cy="288" r="4" fill="#f43f5e" />
-      <text x="72" y="284" class="mono step-num">06</text>
-      <text x="72" y="299" class="sans step-title">CASE NOTES</text>
-      <text x="72" y="311" class="mono step-desc">document evidence for the next case</text>
+      <circle cx="54" cy="296" r="4.5" fill="#22c55e" />
+      <text x="70" y="293" class="mono step-num" fill="#4ade80">CLUE 06</text>
+      <text x="70" y="307" class="sans step-title">CASE CLOSED</text>
+      <text x="70" y="320" class="mono step-desc">archive writeup &amp; script for future cases</text>
     </g>
 
-    <!-- Right Animated Network Graph -->
-    <!-- Edges -->
-    <g stroke="#334155" stroke-width="1.3" opacity="0.85">
-      <line x1="410" y1="115" x2="555" y2="85" />
-      <line x1="555" y1="85" x2="725" y2="120" />
-      <line x1="725" y1="120" x2="795" y2="215" />
-      <line x1="795" y1="215" x2="615" y2="255" />
-      <line x1="615" y1="255" x2="430" y2="225" />
-      <line x1="430" y1="225" x2="410" y2="115" />
-      <!-- Cross links -->
-      <line x1="410" y1="115" x2="615" y2="255" stroke-dasharray="3 4" opacity="0.5" />
-      <line x1="555" y1="85" x2="795" y2="215" stroke-dasharray="3 4" opacity="0.5" />
-      <line x1="430" y1="225" x2="725" y2="120" stroke-dasharray="3 4" opacity="0.5" />
+    <!-- Right Detective Red-String Pinboard -->
+    <!-- Red strings connecting evidence cards -->
+    <g stroke="#e11d48" stroke-width="1.6" opacity="0.75">
+      <line x1="435" y1="108" x2="615" y2="95" />
+      <line x1="615" y1="95" x2="785" y2="128" />
+      <line x1="785" y1="128" x2="765" y2="238" />
+      <line x1="765" y1="238" x2="585" y2="262" />
+      <line x1="585" y1="262" x2="430" y2="225" />
+      <line x1="430" y1="225" x2="435" y2="108" />
+      <!-- Cross investigation threads -->
+      <line x1="435" y1="108" x2="765" y2="238" stroke-dasharray="4 4" opacity="0.45" />
+      <line x1="615" y1="95" x2="585" y2="262" stroke-dasharray="4 4" opacity="0.45" />
     </g>
 
-    <!-- Animated Signal Pulses traveling along edges -->
-    <circle r="3.5" fill="#f8fafc">
-      <animateMotion dur="6s" repeatCount="indefinite" path="M 410 115 L 555 85 L 725 120 L 795 215 L 615 255 L 430 225 Z" />
+    <!-- Animated Signal Pulses along the red strings -->
+    <circle r="3.5" fill="#fde047">
+      <animateMotion dur="5.5s" repeatCount="indefinite" path="M 435 108 L 615 95 L 785 128 L 765 238 L 585 262 L 430 225 Z" />
     </circle>
-    <circle r="3" fill="#38bdf8">
-      <animateMotion dur="4.5s" begin="1.2s" repeatCount="indefinite" path="M 795 215 L 615 255 L 430 225 L 410 115 L 555 85 L 725 120 Z" />
-    </circle>
-    <circle r="2.5" fill="#fb7185">
-      <animateMotion dur="5s" begin="2.5s" repeatCount="indefinite" path="M 410 115 L 615 255 L 725 120 L 430 225 Z" />
+    <circle r="3" fill="#fda4af">
+      <animateMotion dur="4.2s" begin="1.5s" repeatCount="indefinite" path="M 785 128 L 765 238 L 585 262 L 430 225 L 435 108 L 615 95 Z" />
     </circle>
 
-    <!-- Glowing Nodes -->
-    <!-- Node 01 -->
-    <circle cx="410" cy="115" r="22" fill="url(#nodeGlowRose)" />
-    <circle cx="410" cy="115" r="5" fill="#fda4af" />
-    <text x="403" y="96" class="mono node-label">01</text>
+    <!-- Evidence Card 01 -->
+    <g transform="translate(382, 82) rotate(-2)">
+      <rect x="0" y="0" width="106" height="52" rx="6" fill="#18181b" stroke="#3f3f46" stroke-width="1" />
+      <circle cx="53" cy="6" r="4" fill="#f43f5e" />
+      <text x="10" y="21" class="mono card-id">#01 SCENE</text>
+      <text x="10" y="35" class="sans card-lbl">CachyOS 🐧</text>
+      <text x="10" y="46" class="mono card-sub">systemd / kernel</text>
+    </g>
 
-    <!-- Node 02 -->
-    <circle cx="555" cy="85" r="24" fill="url(#nodeGlowRose)" />
-    <circle cx="555" cy="85" r="5.5" fill="#fda4af" />
-    <text x="548" y="66" class="mono node-label">02</text>
+    <!-- Evidence Card 02 -->
+    <g transform="translate(562, 68) rotate(2)">
+      <rect x="0" y="0" width="106" height="52" rx="6" fill="#18181b" stroke="#3f3f46" stroke-width="1" />
+      <circle cx="53" cy="6" r="4" fill="#f43f5e" />
+      <text x="10" y="21" class="mono card-id">#02 LOGS</text>
+      <text x="10" y="35" class="sans card-lbl">Forensics</text>
+      <text x="10" y="46" class="mono card-sub">journalctl / tcpdump</text>
+    </g>
 
-    <!-- Node 03 -->
-    <circle cx="725" cy="120" r="20" fill="url(#nodeGlowRose)" />
-    <circle cx="725" cy="120" r="4.5" fill="#fda4af" />
-    <text x="718" y="102" class="mono node-label">03</text>
+    <!-- Evidence Card 03 -->
+    <g transform="translate(732, 102) rotate(-1.5)">
+      <rect x="0" y="0" width="108" height="52" rx="6" fill="#18181b" stroke="#3f3f46" stroke-width="1" />
+      <circle cx="54" cy="6" r="4" fill="#f43f5e" />
+      <text x="10" y="21" class="mono card-id">#03 CLOUD</text>
+      <text x="10" y="35" class="sans card-lbl">OpenStack</text>
+      <text x="10" y="46" class="mono card-sub">nova / neutron</text>
+    </g>
 
-    <!-- Node 04 (Active Cyan Lab Node) -->
-    <circle cx="795" cy="215" r="28" fill="url(#nodeGlowCyan)">
-      <animate attributeName="r" values="24;32;24" dur="2.6s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="795" cy="215" r="6" fill="#7dd3fc" />
-    <text x="788" y="194" class="mono node-label" fill="#7dd3fc">04</text>
+    <!-- Evidence Card 04 (Active Amber Highlight) -->
+    <g transform="translate(712, 212) rotate(1.5)">
+      <rect x="0" y="0" width="110" height="54" rx="6" fill="#1c1917" stroke="#f59e0b" stroke-width="1.3">
+        <animate attributeName="stroke-opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite" />
+      </rect>
+      <circle cx="55" cy="6" r="4.5" fill="#f59e0b" />
+      <text x="10" y="21" class="mono card-id">#04 LAB TEST</text>
+      <text x="10" y="36" class="sans card-lbl">Containers</text>
+      <text x="10" y="47" class="mono card-sub">docker / sandbox</text>
+    </g>
 
-    <!-- Node 05 -->
-    <circle cx="615" cy="255" r="22" fill="url(#nodeGlowRose)" />
-    <circle cx="615" cy="255" r="5" fill="#fda4af" />
-    <text x="608" y="282" class="mono node-label">05</text>
+    <!-- Evidence Card 05 -->
+    <g transform="translate(532, 236) rotate(-2)">
+      <rect x="0" y="0" width="108" height="52" rx="6" fill="#18181b" stroke="#3f3f46" stroke-width="1" />
+      <circle cx="54" cy="6" r="4" fill="#f43f5e" />
+      <text x="10" y="21" class="mono card-id">#05 PROOF</text>
+      <text x="10" y="35" class="sans card-lbl">Root Cause</text>
+      <text x="10" y="46" class="mono card-sub">verified patch</text>
+    </g>
 
-    <!-- Node 06 -->
-    <circle cx="430" cy="225" r="20" fill="url(#nodeGlowRose)" />
-    <circle cx="430" cy="225" r="4.5" fill="#fda4af" />
-    <text x="423" y="252" class="mono node-label">06</text>
+    <!-- Evidence Card 06 -->
+    <g transform="translate(376, 198) rotate(2)">
+      <rect x="0" y="0" width="108" height="52" rx="6" fill="#18181b" stroke="#22c55e" stroke-width="1" />
+      <circle cx="54" cy="6" r="4" fill="#22c55e" />
+      <text x="10" y="21" class="mono card-id" fill="#4ade80">#06 CLOSED</text>
+      <text x="10" y="35" class="sans card-lbl">Case Notes</text>
+      <text x="10" y="46" class="mono card-sub">bash &amp; docs</text>
+    </g>
   </g>
 </svg>
